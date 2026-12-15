@@ -26,6 +26,46 @@ The RustHub crab was generated with `gpt-image-2.6-flare` via MengMa AI. Third-p
 | [HarfRust](icons/harfrust.png) | [Original](https://raw.githubusercontent.com/harfbuzz/harfrust/HEAD/HarfRust.png) · harfbuzz/harfrust |
 | [Skia](icons/skia.png) | [Original](https://raw.githubusercontent.com/google/skia/HEAD/tools/doxygen/logo.png) · google/skia |
 | [zlib](icons/zlib.png) | [Original](https://zlib.net/images/zlib3d-b1.png) · zlib.net |
+| [Arke](icons/arke.png) | [Original](https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/crates/app/assets/brand/arke-96.png) · Koimsurai/Arke |
+| [Argus](icons/argus.svg) | [Original](https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/resources/logo.svg) · Ray-lea/Argus |
+| [Windows Task Manager](icons/taskmgr.png) | [Original](https://upload.wikimedia.org/wikipedia/commons/a/ac/Windows_11_TASKMGR.png) · [Microsoft · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Windows_11_TASKMGR.png) |
+| [File Explorer](icons/explorer.png) | [Original](https://upload.wikimedia.org/wikipedia/commons/9/9d/Windows_10_File_Explorer_icon.png) · [Microsoft · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Windows_10_File_Explorer_icon.png) |
+| [TeamViewer](icons/teamviewer.webp) | [Original](https://www.teamviewer.com/assets/favicon.png) · www.teamviewer.com |
+| [RustDesk](icons/rustdesk.png) | [Original](https://raw.githubusercontent.com/rustdesk/rustdesk/HEAD/res/128x128.png) · rustdesk/rustdesk |
+| [Visual Studio Code](icons/vscode.svg) | [Original](https://raw.githubusercontent.com/devicons/devicon/HEAD/icons/vscode/vscode-original.svg) · devicons/devicon · MIT |
+| [Zed](icons/zed.png) | [Original](https://raw.githubusercontent.com/zed-industries/zed/HEAD/crates/zed/resources/app-icon.png) · zed-industries/zed |
+| [OpenLogi](icons/openlogi.png) | [Original](https://assets.openlogi.org/brand/openlogi-icon.png) · assets.openlogi.org |
+| [rustyfiles](icons/rustyfiles.png) | [Original](https://raw.githubusercontent.com/gelenmedya/rustyfiles/HEAD/packaging/msix/Assets/Square44x44Logo.targetsize-256_altform-unplated.png) · gelenmedya/rustyfiles |
+| [anarlog](icons/anarlog.png) | [Original](https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png) · fastrepl/anarlog |
+| [Granola](icons/granola.png) | [Original](https://www.granola.ai/favicon/favicon-96x96.png) · www.granola.ai |
+| [Quiet](icons/quiet.png) | [Original](https://raw.githubusercontent.com/s1dashu/quiet-md/HEAD/site/public/apple-touch-icon.png) · s1dashu/quiet-md |
+| [Obsidian](icons/obsidian.svg) | [Original](https://obsidian.md/images/obsidian-logo-gradient.svg) · obsidian.md |
+| [uv](icons/uv.svg) | [Original](https://raw.githubusercontent.com/astral-sh/uv/HEAD/docs/assets/logo-letter.svg) · astral-sh/uv |
+| [Black](icons/black.png) | [Original](https://raw.githubusercontent.com/psf/black/HEAD/docs/_static/logo2-readme.png) · psf/black |
+| [Ruff](icons/ruff.png) | [Original](https://raw.githubusercontent.com/astral-sh/ruff/HEAD/docs/assets/ruff-favicon.png) · astral-sh/ruff |
+| [Helix](icons/helix.svg) | [Original](https://raw.githubusercontent.com/helix-editor/helix/HEAD/logo.svg) · helix-editor/helix |
+| [Neovim](icons/neovim.svg) | [Original](https://raw.githubusercontent.com/devicons/devicon/HEAD/icons/neovim/neovim-original.svg) · devicons/devicon · MIT |
+| [Alacritty](icons/alacritty.svg) | [Original](https://raw.githubusercontent.com/alacritty/alacritty/HEAD/extra/logo/alacritty-simple.svg) · alacritty/alacritty |
+| [Windows Terminal](icons/terminal.svg) | [Original](https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/Terminal.svg) · microsoft/terminal |
+| [fd](icons/fd.png) | [Original](https://raw.githubusercontent.com/sharkdp/fd/HEAD/doc/logo.png) · sharkdp/fd |
+| [Yazi](icons/yazi.png) | [Original](https://raw.githubusercontent.com/sxyazi/yazi/HEAD/assets/logo.png) · sxyazi/yazi |
+| [zoxide](icons/zoxide.svg) | [Original](https://raw.githubusercontent.com/ajeetdsouza/zoxide/HEAD/contrib/logo-light.svg) · ajeetdsouza/zoxide |
+| [Zellij](icons/zellij.png) | [Original](https://raw.githubusercontent.com/zellij-org/zellij/HEAD/assets/logo.png) · zellij-org/zellij |
+| [tmux](icons/tmux.svg) | [Original](https://raw.githubusercontent.com/devicons/devicon/HEAD/icons/tmux/tmux-original.svg) · devicons/devicon · MIT |
+| [bat](icons/bat.svg) | [Original](https://raw.githubusercontent.com/sharkdp/bat/HEAD/doc/logo-header.svg) · sharkdp/bat |
+| [Winc](icons/winc.svg) | [Original](https://raw.githubusercontent.com/DEEIX-AI/Winc/a2b278a06d5c497fdf8f22c25a96f28d9f4db409/crates/winc-app/assets/icon.svg) · DEEIX-AI/Winc |
+| [Notepad++](icons/npp.png) | [Original](https://notepad-plus-plus.org/apple-touch-icon.png) · notepad-plus-plus.org |
+| [DBX](icons/dbx.png) | [Original](https://raw.githubusercontent.com/t8y2/dbx/1624a4d22bc26a4a116ddccd3499c8bcd4ad3528/docs/public/logo-64.png) · t8y2/dbx |
+| [Navicat Premium](icons/navicat.png) | [Original](https://www.navicat.com/images/Navicat_16_Premium_win_256x256.ico) · www.navicat.com |
+
+## 界面截图 · Screenshots
+
+首页引用上游 README 中的界面截图，点击可查看原图。截图版权归各自权利人所有。
+
+Screenshots are linked from the upstream projects at the revisions below. Rights remain with their respective owners.
+
+- [Arke](https://github.com/Koimsurai/Arke) · [Light](https://raw.githubusercontent.com/Koimsurai/Arke/bed81cd4256df94d73d3085cf91716669eec5ab2/.github/assets/split-view.webp) · [Dark](https://raw.githubusercontent.com/Koimsurai/Arke/bed81cd4256df94d73d3085cf91716669eec5ab2/.github/assets/split-view-dark.webp) · [License](https://github.com/Koimsurai/Arke/blob/bed81cd4256df94d73d3085cf91716669eec5ab2/LICENSE)
+- [Argus](https://github.com/Ray-lea/Argus) · [Light](https://raw.githubusercontent.com/Ray-lea/Argus/dec6d37c7575e5ddd979758cdac750ebd8629aa4/docs/images/screenshot-light.png) · [Dark](https://raw.githubusercontent.com/Ray-lea/Argus/dec6d37c7575e5ddd979758cdac750ebd8629aa4/docs/images/screenshot-dark.png) · [License](https://github.com/Ray-lea/Argus/blob/dec6d37c7575e5ddd979758cdac750ebd8629aa4/LICENSE)
 
 ## Lobe Icons
 
