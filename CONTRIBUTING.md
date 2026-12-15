@@ -16,9 +16,9 @@
 
 ## 直接改目录
 
-同一项目逐步采用 Rust 的，放在「原项目迁移」，列一次仓库地址。其他项目按用途归类。复制同一分类中相邻的两行 HTML，第一行并列放原产品和 Rust 项目，第二行横跨两列，简述使用差异并按需附上来源。
+同一项目逐步采用 Rust 的，放在「原项目迁移」，列一次仓库地址。其他项目按用途归类。复制同一分类中的一行 HTML（`<tr>…</tr>`），左侧突出 Rust 项目，列出图标、名称、Star 数、使用场景和仓库链接。右侧用正文字号列出同类软件名称，下方附仓库链接。两侧图标均按 36 像素的长边等比显示。原项目迁移则标注语言变化。各分类按仓库 Star 数从高到低排列。新增时更新项目总数，整体刷新 Star 数时再更新统计日期。
 
-优先采用项目官网或仓库公开的标识，并在[图标来源](assets/CREDITS.md)记录出处和许可。找不到可靠图标时省略对应的图片标签，保留产品名。请勿使用个人头像代替产品图标。
+优先采用项目官网或仓库公开的标识，并在[图标来源](assets/CREDITS.md)记录出处和许可。找不到可靠图标时省略对应的图片标签，保留产品名。请勿使用个人头像代替产品图标。第三方图标与截图保留原有权利，不适用目录的 CC0 声明。
 
 请尽量同步更新[英文版](README.en.md)。提交前用 GitHub 的 **Preview** 看一下表格，确认链接能打开、列数正确。请用自己的话概括，避免复制上游的大段文字。提交的原创整理内容将按 [CC0 1.0](LICENSE) 公开。
 
@@ -34,4 +34,6 @@ Search the [catalog](README.en.md) for both names first. We welcome multiple ind
 
 Use the [suggestion form](https://github.com/hxinchen/rusthub/issues/new?template=recommend.yml) or open a pull request. Include both names, the public Rust repository, the original repository if available, a source, and a practical difference. Describe shared use cases. Only call a project a port or rewrite if upstream documents it as such. Distinguish compatibility goals from verified behavior.
 
-Place in-place migrations under “Upstream migrations” and list the shared repository once. Group other projects by use case. Copy the two HTML rows of a nearby entry, with the projects side by side and the comparison below. Prefer official icons, record [credits](assets/CREDITS.md), and omit missing icons and repository links. Update both language editions when possible. Preview your changes and check the links. For corrections, quote the affected wording and include a source and version where relevant. Original catalog contributions are published under [CC0 1.0](LICENSE).
+Place in-place migrations under “Migrations” and list the shared repository once. Group other projects by use case. Copy one nearby HTML row (`<tr>…</tr>`). Lead with the Rust project on the left, including its icon, name, stars, use case and repository. On the right, use regular body text for the comparable product name and put its repository link below. Size icons on both sides to 36 pixels on the longer edge, keeping their aspect ratio. For migrations, show the language change instead. Sort each category by descending repository stars. Update the project count when adding entries and change the snapshot date when refreshing all counts.
+
+Prefer official icons, record [credits](assets/CREDITS.md), and omit missing icons and repository links. Third-party icons and screenshots are outside the CC0 dedication. Update both language editions when possible. Preview your changes and check the links. For corrections, quote the affected wording and include a source and version where relevant. Original catalog contributions are published under [CC0 1.0](LICENSE).
