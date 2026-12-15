@@ -27,7 +27,7 @@
   </tr>
 </table>
 
-**42 个项目** · 分类内按 GitHub Star 数降序排列（2026-12-15） · [Windows 社区推荐](https://linux.do/t/topic/3319903)
+**43 个项目** · 分类内按 GitHub Star 数降序排列（2026-12-15） · [Windows 社区推荐](https://linux.do/t/topic/3319903)
 
 <a name="desktop"></a>
 
@@ -289,6 +289,12 @@
 
 <table>
   <tr><th width="620" align="left">Rust 项目</th><th width="220" align="left">同类软件</th></tr>
+  <tr>
+    <td width="620"><strong><a href="https://github.com/wrong-nebula/sculta">Sculta</a></strong> &nbsp; <sub>★ 27.2k</sub><br>
+      面向 AI 代理的无头 3D 建模引擎：用声明式脚本建模、做布尔和预览渲染，可导出 GLB、STEP 等格式。目标是替代无头 Blender 的建模流程，完整渲染、绑定和动画仍在路线图中。<br>
+      <sub><a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta</a> &nbsp;·&nbsp; <a href="https://github.com/wrong-nebula/sculta/releases/latest">发布版</a></sub></td>
+    <td width="220"><img src="assets/icons/blender.png" width="36" align="absmiddle" alt="">&nbsp; Blender<br><sub><a href="https://github.com/blender/blender">blender/blender</a></sub></td>
+  </tr>
   <tr>
     <td width="620"><strong><a href="https://github.com/linebender/tiny-skia">tiny-skia</a></strong> &nbsp; <sub>★ 1.7k</sub><br>
       移植部分 CPU 二维绘图功能，支持路径填充、描边和裁剪。文字渲染需搭配其他库。<br>

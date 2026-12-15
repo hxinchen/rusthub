@@ -25,6 +25,7 @@ The RustHub crab was generated with `gpt-image-2.6-flare` via MengMa AI. Third-p
 | [HarfBuzz](icons/harfbuzz.png) | [Original](https://raw.githubusercontent.com/harfbuzz/harfbuzz/HEAD/HarfBuzz.png) · harfbuzz/harfbuzz |
 | [HarfRust](icons/harfrust.png) | [Original](https://raw.githubusercontent.com/harfbuzz/harfrust/HEAD/HarfRust.png) · harfbuzz/harfrust |
 | [Skia](icons/skia.png) | [Original](https://raw.githubusercontent.com/google/skia/HEAD/tools/doxygen/logo.png) · google/skia |
+| [Blender](icons/blender.png) | [Original](https://www.blender.org/) · blender.org |
 | [zlib](icons/zlib.png) | [Original](https://zlib.net/images/zlib3d-b1.png) · zlib.net |
 | [Arke](icons/arke.png) | [Original](https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/crates/app/assets/brand/arke-96.png) · Koimsurai/Arke |
 | [Argus](icons/argus.svg) | [Original](https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/resources/logo.svg) · Ray-lea/Argus |

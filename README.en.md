@@ -27,7 +27,7 @@
   </tr>
 </table>
 
-**42 projects** · Sorted by GitHub stars within categories (Dec 15, 2026) · [Windows picks](https://linux.do/t/topic/3319903)
+**43 projects** · Sorted by GitHub stars within categories (Dec 15, 2026) · [Windows picks](https://linux.do/t/topic/3319903)
 
 <a name="desktop"></a>
 
@@ -289,6 +289,12 @@ These teams adopted Rust within the same project and repository.
 
 <table>
   <tr><th width="620" align="left">Rust project</th><th width="220" align="left">Similar software</th></tr>
+  <tr>
+    <td width="620"><strong><a href="https://github.com/wrong-nebula/sculta">Sculta</a></strong> &nbsp; <sub>★ 27.2k</sub><br>
+      A headless 3D modeling engine for AI agents: write a declarative script to model, run booleans and render previews, then export GLB, STEP and more. It targets headless Blender's modeling workflow; full rendering, rigging and animation remain on the roadmap.<br>
+      <sub><a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta</a> &nbsp;·&nbsp; <a href="https://github.com/wrong-nebula/sculta/releases/latest">Releases</a></sub></td>
+    <td width="220"><img src="assets/icons/blender.png" width="36" align="absmiddle" alt="">&nbsp; Blender<br><sub><a href="https://github.com/blender/blender">blender/blender</a></sub></td>
+  </tr>
   <tr>
     <td width="620"><strong><a href="https://github.com/linebender/tiny-skia">tiny-skia</a></strong> &nbsp; <sub>★ 1.7k</sub><br>
       Ports a subset of CPU drawing operations, including path fills, strokes and clipping. Text rendering needs another library.<br>
