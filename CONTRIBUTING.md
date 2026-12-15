@@ -8,19 +8,17 @@
 
 填写[项目推荐表](https://github.com/hxinchen/rusthub/issues/new?template=recommend.yml)，或直接提交修改 README 的拉取请求（PR）。请提供以下信息。
 
-1. 原软件名、Rust 项目名及公开源码链接。
-2. 能证明两者关系的上游资料，例如项目 README、发布说明、维护者文章。长文请指到相关章节。
-3. 一句说明重写了哪部分，另一句写清使用时最值得注意的差异。项目只声明了兼容目标时，请保留「以……为目标」的措辞。
+1. 原产品名、Rust 项目名及各自的仓库地址。Rust 项目需有公开源码。原产品没有公开仓库时，请保留产品名，仓库地址留空。
+2. 介绍项目功能或两者关系的资料，例如 README、发布说明或维护者文章。长文请指到相关章节。
+3. 说明它们能解决什么共同问题，写清一处值得注意的使用差异。功能相似时按用途介绍。只有上游明确说明时，才称为移植或重写。请把兼容目标与已验证的行为区分开。
 
 例如，[tiny-skia](https://github.com/linebender/tiny-skia) 明确说明它只移植了 Skia 的部分 CPU 绘图功能，且不提供文字渲染。这样的边界能帮助读者判断它是否适合自己的项目。
 
 ## 直接改目录
 
-原项目自己迁移到 Rust 的，放在「原项目迁移」。其他实现按用途归类。项目名链接到源码仓库，若仓库首页没有说明重写关系，请在最后一列补上来源。
+同一项目逐步采用 Rust 的，放在「原项目迁移」，列一次仓库地址。其他项目按用途归类。复制同一分类中相邻的两行 HTML，第一行并列放原产品和 Rust 项目，第二行横跨两列，简述使用差异并按需附上来源。
 
-```markdown
-| 原软件 | [Rust 项目](源码链接) | 重写范围。使用差异及[依据](上游文档链接)。 |
-```
+优先采用项目官网或仓库公开的标识，并在[图标来源](assets/CREDITS.md)记录出处和许可。找不到可靠图标时省略对应的图片标签，保留产品名。请勿使用个人头像代替产品图标。
 
 请尽量同步更新[英文版](README.en.md)。提交前用 GitHub 的 **Preview** 看一下表格，确认链接能打开、列数正确。请用自己的话概括，避免复制上游的大段文字。提交的原创整理内容将按 [CC0 1.0](LICENSE) 公开。
 
@@ -34,6 +32,6 @@
 
 Search the [catalog](README.en.md) for both names first. We welcome multiple independent implementations of the same software, with one entry per repository.
 
-Use the [suggestion form](https://github.com/hxinchen/rusthub/issues/new?template=recommend.yml) or open a pull request. Include the original name, the Rust repository, an upstream source documenting the rewrite, and a practical difference a user should know about. Distinguish compatibility goals from verified behavior.
+Use the [suggestion form](https://github.com/hxinchen/rusthub/issues/new?template=recommend.yml) or open a pull request. Include both names, the public Rust repository, the original repository if available, a source, and a practical difference. Describe shared use cases. Only call a project a port or rewrite if upstream documents it as such. Distinguish compatibility goals from verified behavior.
 
-Place upstream migrations in the first section and other projects under their main use case. Update both language editions when possible. Preview your table row and check the links. For corrections, quote the affected wording and include a source and version where relevant. Original catalog contributions are published under [CC0 1.0](LICENSE).
+Place in-place migrations under “Upstream migrations” and list the shared repository once. Group other projects by use case. Copy the two HTML rows of a nearby entry, with the projects side by side and the comparison below. Prefer official icons, record [credits](assets/CREDITS.md), and omit missing icons and repository links. Update both language editions when possible. Preview your changes and check the links. For corrections, quote the affected wording and include a source and version where relevant. Original catalog contributions are published under [CC0 1.0](LICENSE).

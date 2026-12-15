@@ -1,14 +1,20 @@
-name: 推荐 Rust 重写项目 / Suggest a Rust rewrite
-description: 提供原软件、Rust 实现及重写依据。Link the original, the Rust project and a source.
+name: 推荐 Rust 项目 / Suggest a Rust project
+description: 推荐与熟悉的软件用途相关的 Rust 项目。Share a Rust project and the software it relates to.
 title: "[推荐 / Suggestion] "
 body:
   - type: input
     id: original
     attributes:
-      label: 原软件 / Original software
+      label: 原产品 / Original software
       placeholder: Skia
     validations:
       required: true
+  - type: input
+    id: original_repo
+    attributes:
+      label: 原产品仓库 / Original repository URL
+      description: 没有公开仓库时留空。Leave blank if no public repository is available.
+      placeholder: https://skia.googlesource.com/skia/
   - type: input
     id: project
     attributes:
@@ -19,14 +25,19 @@ body:
   - type: textarea
     id: evidence
     attributes:
-      label: 重写依据 / Evidence of the rewrite
-      description: 请贴出相关段落的链接。Link the relevant README section, release notes or maintainer post.
+      label: 项目资料 / Project documentation
+      description: 提供能说明功能或项目关系的链接。Link to documentation showing what the project does or how it relates to the original.
     validations:
       required: true
   - type: textarea
     id: scope
     attributes:
-      label: 重写范围和使用差异 / Scope and compatibility
+      label: 共同用途和使用差异 / Shared use case and differences
       placeholder: 移植了 Skia 的部分 CPU 二维绘图功能，支持路径填充和描边，不含文字渲染。
     validations:
       required: true
+  - type: textarea
+    id: icons
+    attributes:
+      label: 双方图标来源 / Icon sources
+      description: 请附项目官方图标链接，找不到的留空。Link official icons when available.
