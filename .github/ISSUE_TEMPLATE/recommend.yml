@@ -1,0 +1,32 @@
+name: 推荐 Rust 重写项目 / Suggest a Rust rewrite
+description: 提供原软件、Rust 实现及重写依据。Link the original, the Rust project and a source.
+title: "[推荐 / Suggestion] "
+body:
+  - type: input
+    id: original
+    attributes:
+      label: 原软件 / Original software
+      placeholder: Skia
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Rust 项目源码地址 / Rust repository URL
+      placeholder: https://github.com/linebender/tiny-skia
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 重写依据 / Evidence of the rewrite
+      description: 请贴出相关段落的链接。Link the relevant README section, release notes or maintainer post.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 重写范围和使用差异 / Scope and compatibility
+      placeholder: 移植了 Skia 的部分 CPU 二维绘图功能，支持路径填充和描边，不含文字渲染。
+    validations:
+      required: true
